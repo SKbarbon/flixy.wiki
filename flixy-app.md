@@ -49,7 +49,7 @@ def main (page:flixy.Page):
 	page.add(flixy.Text("Hi"))
 	page.update()
 
-flixy.app(main, view="web_browser", web_port=8000)
+flixy.app(main, view="web_browser", web_port=8000, based_file=__file__)
 ```
 
 This is so easy bruh!
