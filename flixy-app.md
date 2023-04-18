@@ -56,4 +56,5 @@ This is so easy bruh!
 
 
 # Warning and notes
+When you start the web_browser view, it will import all the current around file and folders that live on the same main script path.
 To use this `dist` folder on your php server, you need to copy the `dist` folder on put it on the first path on root, so you can put it inside a folder, and you should NOT copy the `dist` content and put it as index to the server. It designed to work just with and inside the `dist` folder. So the url may look like this: `https://yourdomain.com/dist/` ..
